@@ -1,0 +1,33 @@
+{
+"name": "weconnect-odk-kobotoolbox-dhis2-interoperability-app",
+  "title": "weconnect-odk-kobotoolbox-dhis2-interoperability-app",
+  "version": "1.0.0",
+  "description": "iConnect is a robust and user-friendly interoperability application designed to seamlessly integrate ODK and KoboToolbox data into DHIS2. The app bridges data collection platforms and DHIS2 by providing an intuitive configuration-driven workflow that eliminates the need for advanced technical skills. iConnect enables health programs and implementing partners to efficiently synchronize data collected in ODK/KoboToolbox with DHIS2 datasets, Tracker, or Event programs. It supports flexible data mapping, organizational unit alignment, and controlled synchronization modes, ensuring data consistency, accuracy, and compliance with national health information standards. The application is particularly suited for Ministries of Health, NGOs, and partners working in low-resource settings, where rapid deployment, ease of use, and interoperability are critical. By simplifying complex interoperability and integration processes, iConnect empowers non-technical teams to manage interoperability independently while maintaining data integrity across systems.",
+  "license": "BSD-3-Clause",
+  "private": true,
+  "scripts": {
+    "build": "d2-app-scripts build",
+    "start": "d2-app-scripts start",
+    "server": "node server.js",
+    "test": "d2-app-scripts test",
+    "deploy": "d2-app-scripts deploy"
+  },
+  "devDependencies": {
+    "@dhis2/cli-app-scripts": "^12.7.2"
+  },
+  "dependencies": {
+    "@dhis2/app-runtime": "^3.14.5",
+    "@dhis2/cli": "^5.2.1",
+    "axios": "^1.13.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "lucide-react": "^0.553.0",
+    "react-router-dom": "^7.8.2"
+  },
+  "author": "James Poijo | Kose Bilali",
+  "institions": "MOH South Sudan | HISP South Sudan",
+  "contributors": [
+    "James Poijo <waheedmagienology94@gmail.com>",
+    "Kose Bilali <kosebilali@gmail.com>"
+  ]
+}

@@ -1,0 +1,9 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 16px;
+}
+
+input, button {
+  display: block;
+  margin: 8px 0;
+}
